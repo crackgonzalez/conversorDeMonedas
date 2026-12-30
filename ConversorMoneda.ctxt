@@ -1,0 +1,10 @@
+#BlueJ class context
+#Sun Dec 27 15:11:15 CLST 2026
+comment0.target=ConversorMoneda
+comment1.params=monto tasa
+comment1.target=java.math.BigDecimal convertirOrigenADestino(java.math.BigDecimal, java.math.BigDecimal)
+comment2.params=monto tasa
+comment2.target=java.math.BigDecimal convertirDestinoAOrigen(java.math.BigDecimal, java.math.BigDecimal)
+comment3.params=monto tasa
+comment3.target=void validarDatos(java.math.BigDecimal, java.math.BigDecimal)
+numComments=4

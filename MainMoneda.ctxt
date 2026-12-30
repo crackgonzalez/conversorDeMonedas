@@ -1,0 +1,12 @@
+#BlueJ class context
+#Sun Dec 27 15:11:17 CLST 2026
+comment0.target=MainMoneda
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.params=sc
+comment2.target=java.math.BigDecimal leerBigDecimal(java.util.Scanner)
+comment3.params=sc
+comment3.target=int leerOpcion(java.util.Scanner)
+comment4.params=sc
+comment4.target=java.math.BigDecimal leerTasa(java.util.Scanner)
+numComments=5
